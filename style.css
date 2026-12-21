@@ -1,0 +1,27 @@
+img, video{
+	max-width: 100%;
+	height: auto;
+}
+
+body{
+    background-color: #cbadde;
+    
+}
+body#home{
+    background-color: #dc7dcb;
+
+}
+/*simple navigation*/
+header {
+    background-color: #dc7dcb
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li{
+  display: inline-block;
+  margin-right: 20px;
+}
